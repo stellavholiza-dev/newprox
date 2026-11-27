@@ -1,0 +1,17 @@
+{
+  "name": "qrl-stratum-tcp-proxy",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Transparent TCP forwarder for SRBMiner to a configured QRL pool endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
